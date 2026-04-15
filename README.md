@@ -4,10 +4,13 @@ A specialized Python tool designed to automate the determination of reaction kin
 
 ## 📊 Overview
 In chemical engineering, determining the reaction order is critical for reactor design and scale-up. This tool automates the "Method of Integration" by transforming raw concentration data into four specific linearized forms:
-* **Zero Order:** $[A]$ vs. Time
-* **First Order:** $\ln[A]$ vs. Time
-* **Second Order:** $1/[A]$ vs. Time
-* **Third Order:** $1/[A]^2$ vs. Time
+Zero Order: [A] vs. Time
+
+First Order: ln[A] vs. Time
+
+Second Order: 1/[A] vs. Time
+
+Third Order: 1/[A]² vs. Time
 
 ## 🛠️ Technical Stack
 * **Data Handling:** `pandas` for reading `.csv` and `.xlsx` sensor logs.
@@ -29,12 +32,5 @@ The current diagnostic output showcases the script's ability to handle high-freq
 ### Diagnostic Visualization:
 ![Uncleaned Kinetics Plots](Uncleaned_plot.png)
 
-## 🚀 How to Run
-1. Ensure `kinetics_data.csv` or `large_kinetics_data.xlsx` is in the root directory.
-2. Install dependencies: 
-   ```bash
-   pip install pandas numpy matplotlib scipy openpyxl
-3. Execute the analyzer:Bashpython plotter.py
-The script will generate a 2x2 diagnostic grid and print a final verdict to the terminal including the calculated Rate Constant ($k$) for the winning model.
----
+
 
